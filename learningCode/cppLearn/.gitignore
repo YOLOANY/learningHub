@@ -1,0 +1,35 @@
+# 密钥环境文件
+.env
+
+# VSCode本地配置，不要上传
+.vscode/
+
+# C++编译生成产物
+*.exe
+*.o
+*.obj
+*.out
+*.ilk
+*.pdb
+*.iobj
+*.ipdb
+
+# Windows系统垃圾
+Thumbs.db
+.DS_Store
+
+# Visual Studio 本地缓存，绝对不要提交
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 编译产物
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+cpp basic/99、SnakeGame/history.dat
