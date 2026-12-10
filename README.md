@@ -7,10 +7,10 @@
 | [learningCode/cppLearn](./learningCode/cppLearn) | C++ 基础、面向对象和扫雷练习 |
 | [learningCode/pythonLearn](./learningCode/pythonLearn) | Python 分章节练习 |
 | [learningNotes](./learningNotes) | Java / Agent 学习手册、软件工程基础笔记 |
-| [learnPlan](./learnPlan) | 当前阶段学习计划 |
-| [learnRecords](./learnRecords) | 学习能力、项目实践、验证证据和 AI 协作边界 |
+| [learningPlan](./learningPlan) | 当前阶段学习计划 |
+| [learningRecords](./learningRecords) | 学习能力、项目实践、验证证据和 AI 协作边界 |
 
-PlayEdu 二次开发和拾球记小程序是独立项目，不放入本目录。
+PlayEdu 二次开发、拾球记小程序和学校课程资料保留在各自项目或课程目录，不放入本仓库；具体位置见[实践记录的材料索引](./learningRecords/学习能力与项目实践记录.md)。
 
 ## Git 状态与旧历史
 

@@ -1,4 +1,4 @@
-# learnRecords
+# learningRecords
 
 个人学习能力与项目实践记录，用于整理数据库、Spring Boot、Docker、项目代码阅读与修改、测试验证和 AI 辅助开发的实际证据。
 
@@ -8,7 +8,7 @@
 
 ## 关联位置
 
-- 当前学习计划：`E:\learningHub\learnPlan\阶段学习计划.md`
+- 当前学习计划：`E:\learningHub\learningPlan\阶段学习计划.md`
 - Java / Agent 查阅手册：`E:\learningHub\learningNotes\java-agent学习.md`
 - 软件工程通用笔记：`E:\learningHub\learningNotes\软件工程基础.md`
 - C++ 练习：`E:\learningHub\learningCode\cppLearn`

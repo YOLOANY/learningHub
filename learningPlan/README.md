@@ -1,4 +1,4 @@
-# learnPlan
+# learningPlan
 
 当前阶段学习计划。
 
@@ -13,7 +13,7 @@
 
 ## 关联位置
 
-- 学习能力与项目实践记录：`E:\learningHub\learnRecords\学习能力与项目实践记录.md`
+- 学习能力与项目实践记录：`E:\learningHub\learningRecords\学习能力与项目实践记录.md`
 - Java / Agent 查阅手册：`E:\learningHub\learningNotes\java-agent学习.md`
 - 软件工程通用笔记：`E:\learningHub\learningNotes\软件工程基础.md`
 - C++ 练习：`E:\learningHub\learningCode\cppLearn`
