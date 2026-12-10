@@ -1,0 +1,61 @@
+# 密钥与本地环境文件
+.env
+
+# Claude Code 本地配置
+.claude/
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.iml
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+
+# Windows / macOS 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# C / C++ 编译产物
+*.exe
+*.o
+*.obj
+*.out
+*.ilk
+*.pdb
+*.iobj
+*.ipdb
+x64/
+Debug/
+Release/
+
+# 扫雷游戏本地记录
+/learningCode/cppLearn/cpp basic/99、SnakeGame/history.dat
+
+# Python 字节码 / 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 打包 / 分发
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Python 测试 / 覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
