@@ -19,6 +19,7 @@
 | 实践记录 | [学习能力与项目实践记录.md](./learningRecords/学习能力与项目实践记录.md) | 项目实践、验证证据、能力边界、课程基础和外部材料索引 |
 | Java / Agent 手册 | [java-agent学习.md](./learningNotes/java-agent学习.md) | Java、Spring Boot、MySQL、MyBatis、Docker 与后续 Agent 路线的讲解和任务卡 |
 | 软件工程笔记 | [软件工程基础.md](./learningNotes/软件工程基础.md) | 需求、设计、测试、发布、运维、安全和 AI 应用的工程基础 |
+| 期末复习资料 | [期末复习资料](./learningNotes/期末复习资料/) | 电工电子技术B、线性代数、操作系统（双语）、数据结构与算法四份整理后的复习资料 |
 | C++ 练习 | [cppLearn](./learningCode/cppLearn) | C++ 基础、面向对象和扫雷等练习 |
 | Python 练习 | [pythonLearn](./learningCode/pythonLearn) | Python 分章节练习 |
 
@@ -31,7 +32,7 @@
 
 ## 外部资料
 
-PlayEdu 二次开发、拾球记小程序、学校课程和其他本地练习保留在各自目录，不放入本仓库。具体位置见实践记录中的[主要材料索引](./learningRecords/学习能力与项目实践记录.md)。
+PlayEdu 二次开发、拾球记小程序、学校课程的原始课件和其他本地练习仍保留在各自目录，不放入本仓库；四门课程整理后的期末复习 Markdown 已纳入 `learningNotes/期末复习资料`。原始材料的具体位置见实践记录中的[主要材料索引](./learningRecords/学习能力与项目实践记录.md)。
 
 ## Git 与安全
 
